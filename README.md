@@ -25,17 +25,18 @@
 | Folder | GitHub repository (name unchanged) | Whose lab it is |
 |---|---|---|
 | `dpnelson-lab/` | [`drasticstatic/dpnelson`](https://github.com/drasticstatic/dpnelson) | Douglas: dpnelson.com, his coaching site |
-| `findyourfeathers-lab/` | [`drasticstatic/findyourfeathers`](https://github.com/drasticstatic/findyourfeathers) | Heather: Find Your Feathers, a personal healing and transformation site |
+| `findyourfeathers-lab/` | [`drasticstatic/findyourfeathers`](https://github.com/drasticstatic/findyourfeathers) | Heather: Find Your Feathers, a personal healing and transformation site (her organisation's clones: `~/FindYourFeathers/`) |
 | `O-R-G-lab/` | [`drasticstatic/O-R-G`](https://github.com/drasticstatic/O-R-G) | ORG, the Octagon Research Group (its organisation's clones: `~/Octagon-Religious-Research-Group-ORG/`) |
 | `pir-lab/` | [`drasticstatic/pir`](https://github.com/drasticstatic/pir) | PIR, Psychedelics In Recovery (its organisation's clones: `~/psychedelicsinrecovery/`) |
 | `psanctuary-lab/` | [`drasticstatic/Psanctuary`](https://github.com/drasticstatic/Psanctuary) | Psanctuary (its organisations' clones: `~/psanctuary/`) |
 | `psanctuarychurch-lab/` | *(a folder, not a repository)* | The Church: an older grouping holding two spare clones; the real ones are in `~/psanctuarychurch/`. Its `WHERE-EVERYTHING-WENT.md` says more |
-| `RhebekahStar-lab/` | [`drasticstatic/RhebekahStar`](https://github.com/drasticstatic/RhebekahStar) | Rhebekah: a website Christopher will build with her |
+| `RhebekahStar-lab/` | [`drasticstatic/RhebekahStar`](https://github.com/drasticstatic/RhebekahStar) | Rhebekah: a website Christopher will build with her (her organisation's clones: `~/RhebekahStar/`) |
 | `taylordwraps-lab/` | [`drasticstatic/taylordwraps`](https://github.com/drasticstatic/taylordwraps) | Taylor: Taylor'd Wraps, her vinyl wrap shop (her organisation's clones: `~/taylordwraps/`) |
+| `TMadeAlex-lab/` | [`drasticstatic/TMadeAlex`](https://github.com/drasticstatic/TMadeAlex) | TMade Alex: a futures trader and live streamer, and a home on GitHub made ready for him as a gift (his organisation's clones: `~/TMadeAlex/`) |
 | `the-holy-earth-foundation-lab/` | [`drasticstatic/the-holy-earth-foundation`](https://github.com/drasticstatic/the-holy-earth-foundation) | THEF, The Holy Earth Foundation (its organisation's clones: `~/theholyearthfoundation/`) |
 | `wilson-lawn-ai-assist-lab/` | [`drasticstatic/wilson-lawn-ai-assist`](https://github.com/drasticstatic/wilson-lawn-ai-assist) | Jeff, Christopher's family: Wilson's Lawn Maintenance (its organisation's clones: `~/WILSONSLAWNMAINTENANCE/`) |
 
-Rhebekah's and Heather's labs will get organisations of their own after Christopher meets with them.
+Rhebekah's and Heather's organisations, `RhebekahStar` and `FindYourFeathers`, were created on 2026-11-23, with `TMadeAlex` the day before. Each is being given the same nine repositories; what goes public, and when, is Christopher's to decide.
 
 `drasticstaticLabs.code-workspace` opens every lab in one VS Code window. It is gitignored, like the workspace files in `~/code`.
 
@@ -47,6 +48,7 @@ Rhebekah's and Heather's labs will get organisations of their own after Christop
 ## <img src="assets/icons/history.svg" width="24" height="24" alt=""> History
 
 - **2026-11-06:** the ten folders moved here from `~/code` with `~/code/my-template/scripts/rename-local-repo.py`, and their Claude project folders moved with them (`-Users-christopherwilson-code-<old>` became `-Users-christopherwilson-drasticstaticLabs-<new>`). Four took `-lab` on the way: `taylordwraps`, `wilson-lawn-ai-assist`, `RhebekahStar` and `dpnelson`.
+- **2026-11-23:** `TMadeAlex-lab` was opened here, the eleventh lab, and three organisations got folders of their own for their clones: `~/TMadeAlex/`, `~/RhebekahStar/` and `~/FindYourFeathers/`.
 
 ## <img src="assets/icons/git-pull-request.svg" width="24" height="24" alt=""> Suggest a change
 
