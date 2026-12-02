@@ -26,6 +26,7 @@
 |---|---|---|
 | `dpnelson-lab/` | [`drasticstatic/dpnelson`](https://github.com/drasticstatic/dpnelson) | Douglas: dpnelson.com, his coaching site |
 | `findyourfeathers-lab/` | [`drasticstatic/findyourfeathers`](https://github.com/drasticstatic/findyourfeathers) | Heather: Find Your Feathers, a personal healing and transformation site (her organisation's clones: `~/FindYourFeathers/`) |
+| `MarketAthlete-lab/` | [`drasticstatic/MarketAthlete`](https://github.com/drasticstatic/MarketAthlete) | Erkan, who publishes as Market Athlete: a futures trader, streamer and coach, and a house on the web made ready for him as a gift (his organisation's clones: `~/MarketAthlete/`) |
 | `O-R-G-lab/` | [`drasticstatic/O-R-G`](https://github.com/drasticstatic/O-R-G) | ORG, the Octagon Research Group (its organisation's clones: `~/Octagon-Religious-Research-Group-ORG/`) |
 | `pir-lab/` | [`drasticstatic/pir`](https://github.com/drasticstatic/pir) | PIR, Psychedelics In Recovery (its organisation's clones: `~/psychedelicsinrecovery/`) |
 | `psanctuary-lab/` | [`drasticstatic/Psanctuary`](https://github.com/drasticstatic/Psanctuary) | Psanctuary (its organisations' clones: `~/psanctuary/`) |
@@ -49,6 +50,7 @@ Rhebekah's and Heather's organisations, `RhebekahStar` and `FindYourFeathers`, w
 
 - **2026-11-06:** the ten folders moved here from `~/code` with `~/code/my-template/scripts/rename-local-repo.py`, and their Claude project folders moved with them (`-Users-christopherwilson-code-<old>` became `-Users-christopherwilson-drasticstaticLabs-<new>`). Four took `-lab` on the way: `taylordwraps`, `wilson-lawn-ai-assist`, `RhebekahStar` and `dpnelson`.
 - **2026-11-23:** `TMadeAlex-lab` was opened here, the eleventh lab, and three organisations got folders of their own for their clones: `~/TMadeAlex/`, `~/RhebekahStar/` and `~/FindYourFeathers/`.
+- **2026-12-02:** `MarketAthlete-lab` was opened here, the twelfth lab. Its organisation, `MarketAthlete`, was created the same day, with `~/MarketAthlete/` for its clones.
 
 ## <img src="assets/icons/git-pull-request.svg" width="24" height="24" alt=""> Suggest a change
 
