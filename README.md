@@ -52,6 +52,15 @@ Rhebekah's and Heather's organisations, `RhebekahStar` and `FindYourFeathers`, w
 - **2026-11-23:** `TMadeAlex-lab` was opened here, the eleventh lab, and three organisations got folders of their own for their clones: `~/TMadeAlex/`, `~/RhebekahStar/` and `~/FindYourFeathers/`.
 - **2026-12-02:** `MarketAthlete-lab` was opened here, the twelfth lab. Its organisation, `MarketAthlete`, was created the same day, with `~/MarketAthlete/` for its clones.
 
+## <img src="assets/icons/route.svg" width="24" height="24" alt=""> Public lane
+
+*Added 2026-12-05.* This repository is private. A small part of it has a public twin, [`drasticstatic/drasticstaticLabs-public`](https://github.com/drasticstatic/drasticstaticLabs-public), so the map and the reports can be linked to and shared. Repository names are written to be safe to know; the lane is built so nothing else leaves.
+
+- **An allowlist, not a blocklist.** Only the paths named in `scripts/public-lane-allowlist.txt` travel: this `README.md`, `assets/`, `reports/` (the [GitHub Actions reports](reports/github-actions/)) and a `LICENSE` when one exists. A new file is private until someone names it.
+- **Never published:** `private/`, every `*-lab` folder (each is its own repository), `BelMed/`, the agents' sync folder, `proposals/` (drafts are held until Christopher approves), `CLAUDE.md`, `AGENTS.md` and `scripts/`.
+- **How it runs.** `.github/workflows/sync-public.yml` runs once a day and by hand; `sh scripts/sync-public-local.sh` does the same on the Mac and publishes only with `--push`. Both run the public-lane scanner over every file and every past version first. It follows the same pattern as [`trading-assistant`](https://github.com/drasticstatic/trading-assistant-public-preview)'s public preview.
+- **Related:** [`my-template`](https://github.com/drasticstatic/my-template) (the templates and scripts this lane borrows); [`runbook-tray`](https://github.com/drasticstatic/runbook-tray) (the menu-bar tray; **private**, so that link works only for Christopher).
+
 ## <img src="assets/icons/git-pull-request.svg" width="24" height="24" alt=""> Suggest a change
 
 Noticed something? Open an issue or a pull request against `main` on `drasticstatic/drasticstaticLabs`; Christopher reads them and a person with the role merges with a merge commit. Not on GitHub? Tell Christopher in your own words.
